@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h1 {
+            text-align: center;
+            color: #154360;
+        }
+
+        h3 {
+            background-color: #2874a6;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        .gender label {
+            display: inline-block;
+            margin-right: 20px;
+            font-weight: normal;
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+            margin: 5px;
+            font-size: 16px;
+        }
+
+        .submit {
+            background-color: green;
+        }
+
+        .reset {
+            background-color: red;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        #message {
+            text-align: center;
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>STUDENT REGISTRATION FORM</h1>
+
+    <p style="text-align:center;">
+        Please fill in all the required details.
+    </p>
+
+    <form id="registrationForm">
+
+        <!-- Personal Information -->
+
+        <h3>1. Personal Information</h3>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+               placeholder="Enter your full name" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+
+        <label>Gender:</label>
+
+        <div class="gender">
+            <label>
+                <input type="radio" name="gender" value="Male" required> Male
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Female"> Female
+            </label>
+
+            <label>
+                <input type="radio" name="gender" value="Other"> Other
+            </label>
+        </div>
+
+        <label>Blood Group:</label>
+
+        <select name="bloodgroup">
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+
+
+        <!-- Student Information -->
+
+        <h3>2. Student Information</h3>
+
+        <label>Student Registration Number:</label>
+        <input type="text" name="registration"
+               placeholder="Enter registration number" required>
+
+        <label>Roll Number:</label>
+        <input type="number" name="rollno"
+               placeholder="Enter roll number">
+
+        <label>Course:</label>
+
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option>Computer Engineering</option>
+            <option>Computer Science Engineering</option>
+            <option>Information Technology</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+            <option>Electrical Engineering</option>
+        </select>
+
+        <label>Year:</label>
+
+        <select name="year" required>
+            <option value="">Select Year</option>
+            <option>First Year</option>
+            <option>Second Year</option>
+            <option>Third Year</option>
+        </select>
+
+        <label>Academic Session:</label>
+        <input type="text" name="session"
+               placeholder="Example: 2026-27">
+
+
+        <!-- Contact Information -->
+
+        <h3>3. Contact Information</h3>
+
+        <label>Email Address:</label>
+        <input type="email" name="email"
+               placeholder="example@gmail.com" required>
+
+        <label>Mobile Number:</label>
+        <input type="tel" name="mobile"
+               pattern="[0-9]{10}"
+               placeholder="Enter 10 digit mobile number" required>
+
+        <label>Alternate Mobile Number:</label>
+        <input type="tel" name="alternate"
+               pattern="[0-9]{10}"
+               placeholder="Enter alternate mobile number">
+
+
+        <!-- Address Information -->
+
+        <h3>4. Address Information</h3>
+
+        <label>Permanent Address:</label>
+
+        <textarea name="address" rows="3"
+                  placeholder="Enter permanent address" required></textarea>
+
+        <label>City:</label>
+        <input type="text" name="city">
+
+        <label>State:</label>
+
+        <select name="state">
+            <option value="">Select State</option>
+            <option>Maharashtra</option>
+            <option>Goa</option>
+            <option>Karnataka</option>
+            <option>Gujarat</option>
+            <option>Other</option>
+        </select>
+
+        <label>PIN Code:</label>
+        <input type="text" name="pincode"
+               pattern="[0-9]{6}"
+               placeholder="Enter PIN code">
+
+
+        <!-- Academic Details -->
+
+        <h3>5. Academic Details</h3>
+
+        <label>Previous School / College Name:</label>
+        <input type="text" name="previouscollege">
+
+        <label>Previous Qualification:</label>
+
+        <select name="qualification">
+            <option value="">Select Qualification</option>
+            <option>SSC (10th)</option>
+            <option>HSC (12th)</option>
+            <option>ITI</option>
+            <option>Diploma</option>
+        </select>
+
+        <label>Previous Examination Percentage:</label>
+
+        <input type="number" name="percentage"
+               min="0" max="100" step="0.01">
+
+        <label>Admission Type:</label>
+
+        <select name="admission">
+            <option value="">Select Admission Type</option>
+            <option>First Year Admission</option>
+            <option>Direct Second Year Admission</option>
+        </select>
+
+
+        <!-- Parent Information -->
+
+        <h3>6. Parent / Guardian Information</h3>
+
+        <label>Father's Name:</label>
+        <input type="text" name="fathername">
+
+        <label>Mother's Name:</label>
+        <input type="text" name="mothername">
+
+        <label>Parent / Guardian Mobile Number:</label>
+        <input type="tel" name="parentmobile"
+               pattern="[0-9]{10}">
+
+        <label>Occupation of Father:</label>
+        <input type="text" name="occupation">
+
+
+        <!-- Declaration -->
+
+        <h3>7. Declaration</h3>
+
+        <p>
+            I hereby declare that all the information provided
+            above is true and correct to the best of my knowledge.
+        </p>
+
+        <label style="font-weight:normal;">
+
+            <input type="checkbox" name="declaration" required>
+
+            I agree to the above declaration.
+
+        </label>
+
+
+        <!-- Submit and Reset Buttons -->
+
+        <div class="buttons">
+
+            <button type="submit" class="submit">
+                Submit Registration
+            </button>
+
+            <button type="reset" class="reset">
+                Reset Form
+            </button>
+
+        </div>
+
+    </form>
+
+    <!-- Success Message -->
+
+    <p id="message"></p>
+
+</div>
+
+
+<!-- JavaScript for Form Submission -->
+
+<script>
+    document.getElementById("registrationForm").addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        alert("Student Registration Form Submitted Successfully!");
+
+    });
+</script>
+
+</body>
+</html>
